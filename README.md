@@ -5,9 +5,8 @@ Program Studi Informatika, Universitas Muhammadiyah Malang
 
 Anggota Kelompok
 
-| No | Nama                  |       NIM       |
-| 1  | Ghazi Alghifari Azizi | 202510370110053 |
-| 2  | Rasya Adtya Putra     | 202510370110286 |
+| Ghazi Alghifari Azizi | 202510370110053 |
+| Rasya Adtya Putra     | 202510370110286 |
 
 Deskripsi
 
