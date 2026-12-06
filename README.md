@@ -58,7 +58,7 @@ Tampilan awal
 
 
 Kata ditemukan
-<img width="593" height="865" alt="Screenshot 2026-12-07 015349" src="https://github.com/user-attachments/assets/6dbe3470-c4fe-43f7-b895-9fdd043cb95f" />
+<img width="400" height="450" alt="Screenshot 2026-12-07 015349" src="https://github.com/user-attachments/assets/6dbe3470-c4fe-43f7-b895-9fdd043cb95f" />
 
 
 
