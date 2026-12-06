@@ -44,7 +44,7 @@ Fitur
 Screenshot
 
 Tampilan awal
-<img width="596" height="866" alt="Screenshot 2026-12-07 015318" src="https://github.com/user-attachments/assets/97fd9e07-0b04-4b41-8b56-190b3a8b6fa6" />
+<img width="400" height="500" alt="Screenshot 2026-12-07 015318" src="https://github.com/user-attachments/assets/97fd9e07-0b04-4b41-8b56-190b3a8b6fa6" />
 
 
 
