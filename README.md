@@ -47,20 +47,31 @@ Tampilan awal
 <img width="596" height="866" alt="Screenshot 2026-12-07 015318" src="https://github.com/user-attachments/assets/97fd9e07-0b04-4b41-8b56-190b3a8b6fa6" />
 
 
+
+
 Kata ditemukan
 <img width="593" height="865" alt="Screenshot 2026-12-07 015349" src="https://github.com/user-attachments/assets/6dbe3470-c4fe-43f7-b895-9fdd043cb95f" />
+
+
 
 
 Kata tidak ditemukan (Exception)
 <img width="593" height="867" alt="Screenshot 2026-12-07 015451" src="https://github.com/user-attachments/assets/8df651e2-cc32-4352-80f6-c6132b02f60d" />
 
 
+
+
 Input kosong
 <img width="596" height="862" alt="Screenshot 2026-12-07 015521" src="https://github.com/user-attachments/assets/088029e9-2f59-46eb-bd45-4b785c4d51b0" />
 
 
+
+
 Saran kata & riwayat
 <img width="575" height="573" alt="Screenshot 2026-12-07 015729" src="https://github.com/user-attachments/assets/73d6f053-b2a8-411b-81e6-bbec64c7383e" />
+
+
+
 
 Struktur Proyek
 
